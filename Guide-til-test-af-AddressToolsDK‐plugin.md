@@ -6,4 +6,3 @@
 | Man kommer hen til den rigtige hjemmeside ved at klikke på link i dens plugin beskrivelse  |  |  |
 | Test for hvordan toolet virker i forhold til sammensætning  |  |  |
 | Den zoomer ind på områderne   |  |  |
-|

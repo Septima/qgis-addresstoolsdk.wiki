@@ -1,6 +1,6 @@
 | Funktioner      | Virker      | Virker ikke      | 
 | ------------- | ------------- | ------------- |
-| Pluginet kommer frem i Toolbox i QGIS  |  |  |
+| Pluginet kommer frem i QGIS' Toolbox  |  |  |
 | Pluginet kan afinstalleres, og det fjernes fra QGIS  |  |  |
 | Man kommer hen til de rigtige hjemmesider i dens beskrivelse i Plugin Manager  |  |  |
 | Man kan indsætte sit inputdata fx en csv fil, under Input adressedata |  |  |

@@ -8,6 +8,6 @@
 | Man kan opsætte et udtryk under Adresse udtryk, hvor man fx kan sammensætte adresser med postnumre  |  |  |
 | Resultatet kan både være et temporært lag, men kan også gemmes på computeren |  |  |
 | Resultatets attributtabel viser hvor god sammensætningen af adresser var, og hvor sikker den er på resultatet (målt i A, B, C, hvor A er bedst)  |  |  |
-| Dataen vises i kortet i form af punkter, for hver adresse |  |  |
+| Dataen vises i kortet i form af punkter for hver adresse |  |  |
 | Punkterne sættes korrekt i kortet |  |  |
 | Den zoomer ind på resultatets punkter  |  |  |
